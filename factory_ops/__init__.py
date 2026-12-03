@@ -1,0 +1,1 @@
+"""Factory operations integration."""

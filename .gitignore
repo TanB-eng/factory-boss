@@ -1,0 +1,20 @@
+# Local virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets & local environment config
+.env
+.env.*
+*.local
+
+# Upstream DeerFlow working copy (pinned commit documented in README.md)
+deer-flow/
+
+# Local IDE / OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
